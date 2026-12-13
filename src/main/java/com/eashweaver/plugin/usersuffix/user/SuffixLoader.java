@@ -1,12 +1,12 @@
-package com.artformgames.plugin.usersuffix.user;
+package com.eashweaver.plugin.usersuffix.user;
 
 import cc.carm.lib.easysql.api.SQLQuery;
 import cc.carm.lib.easysql.api.SQLTable;
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.user.User;
-import com.artformgames.core.user.UserKey;
-import com.artformgames.core.user.handler.UserHandlerLoader;
-import com.artformgames.plugin.usersuffix.Main;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.user.User;
+import com.eashweaver.core.user.UserKey;
+import com.eashweaver.core.user.handler.UserHandlerLoader;
+import com.eashweaver.plugin.usersuffix.Main;
 import org.bukkit.plugin.Plugin;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

@@ -1,4 +1,4 @@
-import com.artformgames.plugin.usersuffix.migrator.ArtEssMigrator;
+import com.eashweaver.plugin.usersuffix.migrator.ArtEssMigrator;
 import org.junit.Test;
 
 import java.util.regex.Matcher;

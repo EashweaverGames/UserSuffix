@@ -1,14 +1,14 @@
-package com.artformgames.plugin.usersuffix;
+package com.eashweaver.plugin.usersuffix;
 
 import cc.carm.lib.easyplugin.EasyPlugin;
 import cc.carm.lib.mineconfiguration.bukkit.MineConfiguration;
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.utils.GHUpdateChecker;
-import com.artformgames.plugin.usersuffix.command.UserSuffixCommands;
-import com.artformgames.plugin.usersuffix.conf.PluginConfig;
-import com.artformgames.plugin.usersuffix.conf.PluginMessages;
-import com.artformgames.plugin.usersuffix.hooker.SuffixPlaceholder;
-import com.artformgames.plugin.usersuffix.user.SuffixLoader;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.utils.GHUpdateChecker;
+import com.eashweaver.plugin.usersuffix.command.UserSuffixCommands;
+import com.eashweaver.plugin.usersuffix.conf.PluginConfig;
+import com.eashweaver.plugin.usersuffix.conf.PluginMessages;
+import com.eashweaver.plugin.usersuffix.hooker.SuffixPlaceholder;
+import com.eashweaver.plugin.usersuffix.user.SuffixLoader;
 import dev.rollczi.litecommands.LiteCommands;
 import org.bstats.bukkit.Metrics;
 import org.bukkit.Bukkit;

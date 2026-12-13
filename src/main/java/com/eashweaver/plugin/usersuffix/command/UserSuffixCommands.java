@@ -1,11 +1,11 @@
-package com.artformgames.plugin.usersuffix.command;
+package com.eashweaver.plugin.usersuffix.command;
 
 import cc.carm.lib.easyplugin.utils.ColorParser;
-import com.artformgames.core.ArtCore;
-import com.artformgames.plugin.usersuffix.conf.PluginConfig;
-import com.artformgames.plugin.usersuffix.conf.PluginMessages;
-import com.artformgames.plugin.usersuffix.migrator.ArtEssMigrator;
-import com.artformgames.plugin.usersuffix.user.SuffixAccount;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.plugin.usersuffix.conf.PluginConfig;
+import com.eashweaver.plugin.usersuffix.conf.PluginMessages;
+import com.eashweaver.plugin.usersuffix.migrator.ArtEssMigrator;
+import com.eashweaver.plugin.usersuffix.user.SuffixAccount;
 import dev.rollczi.litecommands.annotations.argument.Arg;
 import dev.rollczi.litecommands.annotations.command.Command;
 import dev.rollczi.litecommands.annotations.context.Context;

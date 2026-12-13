@@ -1,10 +1,10 @@
-package com.artformgames.plugin.usersuffix.user;
+package com.eashweaver.plugin.usersuffix.user;
 
 import cc.carm.lib.easyplugin.utils.ColorParser;
-import com.artformgames.core.user.User;
-import com.artformgames.core.user.handler.AbstractUserHandler;
-import com.artformgames.core.user.handler.UserHandler;
-import com.artformgames.plugin.usersuffix.conf.PluginConfig;
+import com.eashweaver.core.user.User;
+import com.eashweaver.core.user.handler.AbstractUserHandler;
+import com.eashweaver.core.user.handler.UserHandler;
+import com.eashweaver.plugin.usersuffix.conf.PluginConfig;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;

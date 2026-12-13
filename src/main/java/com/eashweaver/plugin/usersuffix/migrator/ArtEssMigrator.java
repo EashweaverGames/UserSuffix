@@ -1,10 +1,10 @@
-package com.artformgames.plugin.usersuffix.migrator;
+package com.eashweaver.plugin.usersuffix.migrator;
 
 import cc.carm.lib.easyplugin.utils.ColorParser;
 import cc.carm.lib.easysql.api.SQLQuery;
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.user.UserKey;
-import com.artformgames.plugin.usersuffix.user.SuffixLoader;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.user.UserKey;
+import com.eashweaver.plugin.usersuffix.user.SuffixLoader;
 
 import java.sql.ResultSet;
 import java.util.HashSet;

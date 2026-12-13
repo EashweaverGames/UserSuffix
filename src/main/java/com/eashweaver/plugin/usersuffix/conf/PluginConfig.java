@@ -1,4 +1,4 @@
-package com.artformgames.plugin.usersuffix.conf;
+package com.eashweaver.plugin.usersuffix.conf;
 
 import cc.carm.lib.configuration.core.Configuration;
 import cc.carm.lib.configuration.core.annotation.HeaderComment;

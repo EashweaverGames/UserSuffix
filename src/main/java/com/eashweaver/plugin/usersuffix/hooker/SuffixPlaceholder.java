@@ -1,8 +1,8 @@
-package com.artformgames.plugin.usersuffix.hooker;
+package com.eashweaver.plugin.usersuffix.hooker;
 
 import cc.carm.lib.easyplugin.papi.EasyPlaceholder;
-import com.artformgames.core.ArtCore;
-import com.artformgames.plugin.usersuffix.user.SuffixAccount;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.plugin.usersuffix.user.SuffixAccount;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.jetbrains.annotations.NotNull;
